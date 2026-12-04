@@ -2,7 +2,7 @@
 name: 3d-print-modeling
 description: "理解诉求并推进完整3D打印项目：研究设计、建模、视觉表达、制造优化与实物迭代；连接专业技能和项目管理，按需用Jev辅助路线与参数取舍，每次使用回收问题和经验。"
 metadata:
-  version: "1.8.0"
+  version: "1.9.0"
   repository: "https://github.com/Loveacup/3d-print-modeling"
   issue_tracker: "https://github.com/Loveacup/3d-print-modeling/issues"
 ---
@@ -22,6 +22,8 @@ metadata:
 - **先复用相关知识。** 按问题读取下方参考与已有案例，不加载全部历史。使用经验前核条件与证据，按[复用边界](references/closeout.md#下次读取应用与纠错)只补变化影响的验证；遇到反例修正原因与适用范围，不把项目数字或成功当作通用保证。
 
 ## 按问题组织专业能力
+
+先按[设计与制造工作流](references/workflow-lanes.md)选入口：需求与方案、从零建模、原生源改模、网格修模／复刻、装配、图审分别有输入和通过条件；要交打印工程再接切片、调参、分色、诊断或合盘。主技能负责保护基线、验收和工具交接。可按项目选 [Forma](references/forma-workflow.md) 为新件及其原生源的主力，不为统一工具迁移有效源。
 
 | 当前需要 | 判断与读取入口 |
 | --- | --- |
@@ -75,4 +77,4 @@ metadata:
 
 本地文件更新不等于其他会话已加载、云端同步或后台监听；不新增常驻机制。共享文件写入前重读并合并本次内容，保留并行成果。需要历史依据时再读[会话来源](references/session-sources.md)、[项目结构库](references/project-patterns.md)、[B-RAIL案例](references/b-rail-case.md)或当前项目的收尾记录。
 
-公开版1.8.0在[独立仓库](https://github.com/Loveacup/3d-print-modeling)维护，技能自身反馈见[Issues](https://github.com/Loveacup/3d-print-modeling/issues)；内容边界与来源见[发布说明](references/publication-notes.md)。本包不包含所提专业技能、私人记录或运行环境；可选原生网格探针与交付身份工具仅用Python标准库，缺专业能力时查[配套上游安装目录](references/upstream-skills.md)，不自动安装或部署。
+公开版1.9.0在[独立仓库](https://github.com/Loveacup/3d-print-modeling)维护，技能自身反馈见[Issues](https://github.com/Loveacup/3d-print-modeling/issues)；内容边界与来源见[发布说明](references/publication-notes.md)。本包不包含所提专业技能、私人记录或运行环境；随包检查脚本仅用 Python 标准库，缺专业能力时查[配套上游安装目录](references/upstream-skills.md)，不自动安装或部署。

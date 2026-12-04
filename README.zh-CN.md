@@ -12,7 +12,7 @@
 
 </div>
 
-这是面向 AI Agent 与创作者的开放式 **3D 打印项目主技能**（当前版本 `v1.8.0`）。它不把 3D 打印项目简化成一次性“文字生成网格”或孤立的切片参数调整，而是让主模型真正理解人的使用目标，亲自研究机制、设计方案、建模、视觉表达并诊断数字或实物问题；只在任务确实需要时按需连接专业 skills，把各环节接成完整、可交付的项目。
+这是面向 AI Agent 与创作者的开放式 **3D 打印项目主技能**（当前版本 `v1.9.0`）。它不把 3D 打印项目简化成一次性“文字生成网格”或孤立的切片参数调整，而是让主模型真正理解人的使用目标，亲自研究机制、设计方案、建模、视觉表达并诊断数字或实物问题；只在任务确实需要时按需连接专业 skills，把各环节接成完整、可交付的项目。
 
 **建模与视觉表达始终处于中心。** 制造条件、真实刀路与实物反馈从一开始就参与设计判断。你可以从一个模糊想法、带尺现场照片、需要局部改动的现有 CAD/STL/3MF 文件，或者已经打印出来但配合不好、容易损坏的零件切入，直接从当前最关键的未知开始工作。
 
@@ -25,6 +25,8 @@
 *原创概念示意，不是 CAD 渲染、切片截图或经过验证的实物。连线表示反馈回路，不代表必须依次走完的固定阶段。*
 
 <a id="start"></a>
+[按目标选工作流](references/workflow-lanes.md)：从零建模、原生改模、网格修复、装配与图审有各自入口，按需连接切片、调参、分色、诊断与多盘交付。
+
 ## 从一个真实问题开始
 
 ### 1. 克隆并核验技能包
@@ -42,7 +44,7 @@ test -f SKILL.md && test -f 'templates/核心需求.md' && printf 'Skill files f
 
 仓库根目录就是完整技能包；请保留 `SKILL.md` 同级的 `references/`、`templates/`、`agents/`及可选`scripts/`。
 - **可观察的成功判据：** 命令会打印当前技能包的绝对路径，并在两份入口文件存在时输出 `Skill files found`。
-- **该检查不证明什么：** 它不测试客户端全局技能注册、不安装上游 CAD／切片运行环境，也不验证任何模型几何。克隆默认跟随仓库当前主分支；本 README 对应 **1.8.0**。
+- **该检查不证明什么：** 它不测试客户端全局技能注册、不安装上游 CAD／切片运行环境，也不验证任何模型几何。克隆默认跟随仓库当前主分支；本 README 对应 **1.9.0**。
 
 ### 2. 免安装跑通第一次概念梳理
 
@@ -159,7 +161,7 @@ python -B -m unittest discover -s scripts/tests -v
 | 模块化收纳／挂载接口复用、导轨减薄保护与造型分区案例 | [模块化收纳接口总览](references/modular-systems.md)（[Gridfinity](references/modular-systems/gridfinity.md) · [SKÅDIS](references/modular-systems/skadis.md) · [HSW](references/modular-systems/honeycomb.md) · [B-RAIL](references/modular-systems/b-rail.md) · [来源索引](references/modular-systems/source-index.tsv)）· [B-RAIL 减薄案例](references/b-rail-case.md) · [按需造型与分区案例](references/aesthetic-cases.md) |
 | 建模路线选择、专业技能衔接、Jev 副手与 20 项上游按需安装 | [按任务连接专业能力](references/tool-routing.md) · [20 项配套技能上游目录](references/upstream-skills.md) |
 | 项目文件组织、Dot 协同与每次使用后的问题／知识闭环 | [项目管理、文档与接续](references/project-organization.md) · [Dot 与本地执行会话协作](references/dot-local-collaboration.md) · [每次使用收尾与知识循环](references/closeout.md) · [来源记录与证据分层](references/session-sources.md) |
-| 公开包范围、v1.1.0–v1.8.0 演进记录及一手文献／源码／许可依据 | [公开发布范围 · 1.8.0](references/publication-notes.md) |
+| 公开包范围、v1.1.0–v1.9.0 演进记录及一手文献／源码／许可依据 | [公开发布范围 · 1.9.0](references/publication-notes.md) |
 
 <a id="evidence"></a>
 ## 证据、反馈与复用

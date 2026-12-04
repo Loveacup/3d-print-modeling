@@ -12,12 +12,12 @@ English · [简体中文](README.zh-CN.md)
 
 </div>
 
-An open-ended **3D-printing project main skill** (`v1.8.0`) for AI agents and the people building physical objects with them. Instead of reducing a project to one-shot text-to-mesh generation or isolated slicer parameter tweaks, the main agent understands the real use case, researches mechanisms, designs, models, communicates visually and diagnoses physical or digital failures—bringing in specialist skills only when the problem calls for them.
+An open-ended **3D-printing project main skill** (`v1.9.0`) for AI agents and the people building physical objects with them. Instead of reducing a project to one-shot text-to-mesh generation or isolated slicer parameter tweaks, the main agent understands the real use case, researches mechanisms, designs, models, communicates visually and diagnoses physical or digital failures—bringing in specialist skills only when the problem calls for them.
 
 **Modeling and visual communication stay at the center.** Manufacturing constraints, toolpath evidence and physical print feedback inform the geometry from the start. Enter wherever your current problem lives: a rough idea, site photos with measurements, an existing CAD/STL/3MF file that needs targeted modification, or a printed part that does not fit or hold up.
 
 > **What this repository is—and is not:**
-> - **Included here:** The authoritative root skill package (`SKILL.md`, on-demand `references/` guides, `templates/核心需求.md`, `agents/openai.yaml` and original concept diagrams), plus optional standard-library native-mesh and delivery-identity tools with synthetic tests in `scripts/`.
+> - **Included here:** The authoritative root skill package (`SKILL.md`, on-demand `references/` guides, `templates/核心需求.md`, `agents/openai.yaml` and original concept diagrams), plus optional standard-library mesh, delivery, and tuning handoff checks with synthetic tests in `scripts/`.
 > - **Not included here:** No bundled CAD engine, slicer binary, third-party skill code, automatic installer, printer controller or pre-printed model library. Reading the skill requires only an AI agent that can read local Markdown files; generating or verifying CAD solids, meshes, drawings, `.3mf` projects or G-code requires the corresponding local tools.
 
 ![Conceptual capability map: human needs guide modeling and visual communication; research, manufacturing and evidence feed the design; lessons are applied and corrected on the next use.](docs/images/project-map.en.svg)
@@ -25,6 +25,8 @@ An open-ended **3D-printing project main skill** (`v1.8.0`) for AI agents and th
 *Original concept diagram—not a CAD render, slicer screenshot or tested physical product. Connections show feedback loops, not mandatory sequential stages.*
 
 <a id="start"></a>
+[Workflow entry points](references/workflow-lanes.md): modeling, native edits, mesh repair, assemblies and drawings are distinct from slicing, tuning, color handoffs, diagnostics and multi-plate release.
+
 ## Start with one real question
 
 ### 1. Clone and verify the skill package
@@ -42,7 +44,7 @@ test -f SKILL.md && test -f 'templates/核心需求.md' && printf 'Skill files f
 
 The repository root is the complete skill package; keep `references/`, `templates/`, `agents/` and the optional `scripts/` alongside `SKILL.md`.
 - **Observable check:** The command prints the absolute package path followed by `Skill files found`, confirming the main entry file and core requirements template are present locally.
-- **What this check does not prove:** It does not register the skill globally in a client, install upstream CAD/slicer runtimes, or validate any geometry. The clone tracks the repository's default branch; this README describes **1.8.0**.
+- **What this check does not prove:** It does not register the skill globally in a client, install upstream CAD/slicer runtimes, or validate any geometry. The clone tracks the repository's default branch; this README describes **1.9.0**.
 
 ### 2. Run a zero-install concept trial with your agent
 
@@ -170,7 +172,7 @@ All repository documentation below is in Chinese except `README.md`; file paths,
 | Adapt modular storage/mounting ecosystems or study form/partition cases | [Modular systems overview](references/modular-systems.md) ([Gridfinity](references/modular-systems/gridfinity.md) · [SKÅDIS](references/modular-systems/skadis.md) · [HSW](references/modular-systems/honeycomb.md) · [B-RAIL](references/modular-systems/b-rail.md) · [source-index.tsv](references/modular-systems/source-index.tsv)) · [B-RAIL thinning case](references/b-rail-case.md) · [Aesthetic cases](references/aesthetic-cases.md) |
 | Route to specialist skills, use Jev comparisons or check upstream installation | [Tool routing & Jev sidekick](references/tool-routing.md) · [20 upstream skill entries](references/upstream-skills.md) |
 | Organize project files, coordinate with Dot and run the closeout loop | [Project organization](references/project-organization.md) · [Dot-local collaboration](references/dot-local-collaboration.md) · [Closeout & knowledge loop](references/closeout.md) · [Session sources & evidence tiers](references/session-sources.md) |
-| Check public package scope, v1.1.0–v1.8.0 changes and literature/license citations | [Publication notes](references/publication-notes.md) |
+| Check public package scope, v1.1.0–v1.9.0 changes and literature/license citations | [Publication notes](references/publication-notes.md) |
 
 <a id="evidence"></a>
 ## Evidence, feedback and reuse
